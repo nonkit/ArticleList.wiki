@@ -1,5 +1,6 @@
 # FOR USE
-- [Users Guide](Users-Guide)
+## MSDN Blog Article List
+- [Users Guide](MSDN-Blog-Article-List-Users-Guide)
 
 # FOR DEVELOPMENT
 - TBD
