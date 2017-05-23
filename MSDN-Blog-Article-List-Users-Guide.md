@@ -1,12 +1,12 @@
 MSDN Blog Article List<br>
-Version 0.2
+Version 0.3
 # Users Guide
 ## Usage 1 - User Ed Blog
 1. Input following parameters:
    - **Blog**: user_ed
    - **Tag**: Small Basic
    - **Output**: UserEdArticleList.html
-1. Push [Run] Button
+1. Push [OK] Button
 
 ![screen shot](MSDNBlogArticleList02.png)
 
@@ -15,6 +15,6 @@ Version 0.2
    - **Blog**: smallbasic
    - **Tag**:
    - **Output**: BlogArticleList.html
-1. Push [Run] Button
+1. Push [OK] Button
 
 ![screen shot](MSDNBlogArticleList03.png)
